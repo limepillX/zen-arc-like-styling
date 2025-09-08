@@ -1,0 +1,7 @@
+#sidebar-header {
+    display: none !important;
+}
+
+#header:has(#select) {
+    display: none !important;
+}

@@ -1,0 +1,40 @@
+@import "modules/nav-buttons.css";
+@import "modules/group-tab.css";
+@import "modules/tabs.css";
+@import "modules/workspaces.css";
+@import "modules/no-statuspanel.css";
+@import "modules/glance-buttons.css";
+@import "modules/ai-sidebar.css";
+
+:root {
+    --tab-font-size: 14px;
+    --tab-pending-opacity: 0.55;
+    --tab-color: #e0e0e0;
+    --toolbox-textcolor: var(--tab-color) !important;
+}
+
+/* Default Arc font */
+@font-face {
+    font-family: "SF-Pro";
+    src: url("fonts/SF-Pro.ttf");
+}
+
+/* Our symbols font */
+@font-face {
+    font-family: "SF-Symbols";
+    src: url("modules/fonts/SF-Symbols.ttf");
+}
+
+/* Apple's Emoji Font */
+@font-face {
+    font-family: "Color-Emoji";
+    src: url("modules/fonts/ACEmoji.ttf");
+}
+
+* {
+    font-family: "SF-Pro", Arial;
+}
+
+#zen-current-workspace-indicator #zen-current-workspace-indicator-icon {
+    font-family: "Color-Emoji" !important;
+}

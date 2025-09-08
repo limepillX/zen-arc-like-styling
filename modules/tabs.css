@@ -1,0 +1,44 @@
+#tabbrowser-tabs
+    .tabbrowser-tab:not([pinned]):is([visuallyselected]):not(:hover)
+    .tab-close-button {
+    display: none !important;
+}
+
+#tabs-newtab-button {
+    font-size: 1.1em;
+}
+
+#tabbrowser-tabs {
+    .tabbrowser-tab {
+        #tab-label-input,
+        .tab-label {
+            font-size: var(--tab-font-size) !important;
+            letter-spacing: 0.4px;
+            color: var(--tab-color) !important;
+        }
+        .tab-icon-image,
+        .tab-label-container {
+            &:not([selected], [multiselected]) {
+                opacity: calc(var(--tab-pending-opacity) + 0.3) !important;
+            }
+        }
+        @media (-moz-bool-pref: "zen.tabs.dim-pending") {
+            &[pending="true"] {
+                .tab-icon-image,
+                .tab-label-container:not([selected], [multiselected]) {
+                    opacity: var(--tab-pending-opacity) !important;
+                }
+            }
+        }
+    }
+}
+#clear-button {
+    display: none !important;
+}
+#sort-button {
+    right: 0 !important;
+}
+
+.zen-workspace-tabs-section[hide-separator] .pinned-tabs-container-separator {
+    margin-top: 8px !important;
+}

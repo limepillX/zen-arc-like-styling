@@ -1,0 +1,22 @@
+/* #zen-workspaces-button {
+    height: 120% !important;
+} */
+
+#zen-sidebar-top-buttons {
+    margin: 9px 2px 5px 2px !important;
+}
+
+#zen-workspaces-button .subviewbutton {
+    transform: scale(1);
+    font-size: 16px !important;
+}
+
+#zen-sidebar-foot-buttons {
+    padding: 0 6px !important;
+    padding-top: 5px !important;
+    margin: 5px 0 !important;
+}
+
+.zen-current-workspace-indicator-icon {
+    font-size: medium;
+}
